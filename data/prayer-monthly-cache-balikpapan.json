@@ -1520,7 +1520,7 @@
       "method": 20,
       "school": 0,
       "source": "AlAdhan API / method 20 (Indonesia)",
-      "updatedAt": "2027-01-02T04:59:36.661Z",
+      "updatedAt": "2027-01-02T10:59:37.402Z",
       "days": [
         {
           "date": "2027-01-01",
@@ -1528,7 +1528,7 @@
             "subuh": "04:46",
             "terbit": "06:10",
             "dzuhur": "12:16",
-            "ashar": "15:42",
+            "ashar": "15:41",
             "maghrib": "18:21",
             "isya": "19:36"
           },
@@ -1784,7 +1784,7 @@
             "subuh": "04:54",
             "terbit": "06:17",
             "dzuhur": "12:22",
-            "ashar": "15:47",
+            "ashar": "15:46",
             "maghrib": "18:28",
             "isya": "19:42"
           },
@@ -2026,5 +2026,5 @@
   "provinsi": "Kalimantan Timur",
   "timezone": "Asia/Makassar",
   "source": "AlAdhan API / method 20 (Indonesia)",
-  "updatedAt": "2027-01-02T04:59:36.661Z"
+  "updatedAt": "2027-01-02T10:59:37.402Z"
 }
